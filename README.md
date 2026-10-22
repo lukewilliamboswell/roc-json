@@ -1,5 +1,13 @@
-
 # Json Package for Roc 🤘
+
+> [!WARNING]
+> **This package is no longer maintained and is not needed.**
+>
+> It has been superseded by Roc's builtin `Json` type, which decodes JSON directly into records using type-driven information. Please use the builtin instead.
+>
+> For custom parsers that the builtin cannot handle, see [roc-parser](https://github.com/lukewilliamboswell/roc-parser).
+>
+> This repository is archived and kept for historical reference only.
 
 :warning: On linux `--linker=legacy` is necessary for this package because of [this roc issue](https://github.com/roc-lang/roc/issues/3609) 
 
